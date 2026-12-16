@@ -28,7 +28,7 @@ export const nav = [
 // Only real, countable numbers.
 export const stats = [
   { value: '6', label: 'Client websites live' },
-  { value: '4', label: 'Full-stack platforms shipped' },
+  { value: '5', label: 'Full-stack platforms shipped' },
   { value: '2', label: 'Countries with live client sites' },
   { value: '5+', label: 'Tech stacks in production' },
 ];
@@ -51,6 +51,22 @@ export const services = [
 
 // Full-stack case studies
 export const caseStudies = [
+  {
+    id: 'gabanational',
+    name: 'Gaba National',
+    kind: 'Home appliances e-commerce store',
+    tech: 'E-commerce',
+    summary: 'A complete online store for a home appliances brand — from air fryers and blenders to refrigerators and inverter ACs — built to sell and run big seasonal campaigns.',
+    points: [
+      'Shop by category with a visual category carousel',
+      'Best sellers, featured products and new arrivals with discount and sold-out badges',
+      'Campaign hero banners for mega sales and flash discounts',
+      'Cart, customer accounts, blog and newsletter sign-up',
+    ],
+    stack: ['Next.js', 'React', 'E-commerce', 'Vercel'],
+    url: '',
+    shot: '/work/gabanational-long.jpg',
+  },
   {
     id: 'smartsociety',
     name: 'SmartSociety',
@@ -135,7 +151,6 @@ export const siteFilters = ['All', 'Shopify', 'WordPress', 'Custom'];
 
 // More client work without screenshots
 export const moreWork = [
-  { name: 'Gaba National', what: 'Business website', text: 'A fast, modern company website built on Next.js and deployed on Vercel.', tags: 'Next.js · React · Vercel' },
   { name: 'Grocery & ration supplier', what: 'Order portal, admin panel & POS', text: 'Online ordering for the client’s customers, an admin panel for orders and stock, an in-store POS, and a voiceover tutorial video for customers.', tags: 'Web app · POS · Tutorial video' },
   { name: 'Hilton Printers', what: 'Admin panel, SEO & reels', text: 'PHP/MySQL admin panel for content, leads and analytics, SEO pages for book, Quran and pharma packaging, and branded social reels.', tags: 'PHP · MySQL · SEO · Video' },
   { name: 'A. Razzak Book Stall', what: 'Promo videos & AI reels', text: 'Promo video editing and trending AI character reels for three retail branches, made for Meta ad campaigns.', tags: 'Video · AI reels · Meta ads' },

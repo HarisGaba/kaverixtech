@@ -46,8 +46,8 @@ export default function Home() {
               <Browser url="baitalmisk.com" className="hv hv-2">
                 <img src="/work/baitalmisk-cover.jpg" alt="" />
               </Browser>
-              <Browser url="event-display-frontend.vercel.app" className="hv hv-3">
-                <img src="/work/eventsphere-hero.jpg" alt="" />
+              <Browser url="gabanational" className="hv hv-3">
+                <img src="/work/gabanational-cover.jpg" alt="" />
               </Browser>
             </div>
           </div>
@@ -104,7 +104,7 @@ export default function Home() {
                 <p className="kicker">Case studies</p>
                 <h2>Platforms we’ve <b>designed and built.</b></h2>
               </div>
-              <p className="muted">Full-stack systems across ASP.NET Core, MERN and PHP. Hover a screenshot to scroll through the real product.</p>
+              <p className="muted">E-commerce and full-stack systems across Next.js, ASP.NET Core, MERN and PHP. Hover a screenshot to scroll through the real product.</p>
             </div>
 
             <div className="cases">
@@ -112,7 +112,7 @@ export default function Home() {
                 <article key={c.id} className={`case reveal${i % 2 ? ' flip' : ''}`}>
                   <div className="case-media">
                     {c.shot ? (
-                      <Browser url={c.url ? c.url.replace(/^https?:\/\//, '').replace(/\/$/, '') : c.name.toLowerCase()}>
+                      <Browser url={c.url ? c.url.replace(/^https?:\/\//, '').replace(/\/$/, '') : c.name.toLowerCase().replace(/[^a-z0-9]/g, '')}>
                         <div className="scroll-shot tall" role="img" aria-label={`${c.name} screenshot`} style={{ backgroundImage: `url(${c.shot})` }} />
                       </Browser>
                     ) : (
