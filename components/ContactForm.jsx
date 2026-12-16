@@ -44,7 +44,7 @@ export default function ContactForm() {
       <label>Email<input name="email" type="email" placeholder="you@company.com" required /></label>
       <label>Service
         <select name="service">
-          <option>Web development</option><option>Mobile app</option><option>ERP / POS</option>
+          <option>Web development</option><option>Shopify / WordPress store</option><option>Mobile app</option><option>ERP / POS</option>
           <option>AI solution</option><option>AI micro drama</option><option>UGC video ads</option>
           <option>UI/UX design</option><option>Other</option>
         </select>

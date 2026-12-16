@@ -3,11 +3,11 @@ import { site } from '@/data/site';
 
 export const metadata = {
   metadataBase: new URL(site.url),
-  title: 'KaverixTech — Software House in Karachi | Web, Mobile, ERP & AI',
+  title: 'KaverixTech — Software House | Web, E-commerce, ERP, AI & Video',
   description:
-    'KaverixTech designs and builds custom websites, mobile apps, ERP & POS systems, AI solutions, AI micro dramas and UGC video ads for businesses in Pakistan and worldwide.',
+    'KaverixTech designs and builds custom websites, Shopify & WordPress stores, ERP & POS systems, AI solutions, AI micro dramas and UGC video ads for businesses worldwide.',
   keywords: [
-    'software house Karachi', 'web development Pakistan', 'mobile app development', 'ERP POS system',
+    'software house', 'custom web development', 'Shopify development', 'WordPress development', 'ERP POS system',
     'AI solutions', 'UGC ads', 'AI micro drama', 'KaverixTech',
   ],
   alternates: { canonical: '/' },
@@ -31,7 +31,6 @@ const jsonLd = {
   url: site.url,
   email: site.email,
   logo: `${site.url}/logo/kaverixtech-mark.svg`,
-  address: { '@type': 'PostalAddress', addressLocality: 'Karachi', addressCountry: 'PK' },
 };
 
 export default function RootLayout({ children }) {
